@@ -1,0 +1,41 @@
+sku,category,unit_cost_inr,lead_time_weeks
+SOF-01,Sofa,38900.0,1
+SOF-02,Sofa,21090.0,1
+SOF-03,Sofa,41130.0,5
+SOF-04,Sofa,43270.0,2
+SOF-05,Sofa,44090.0,5
+BED-01,Bed,37570.0,5
+BED-02,Bed,29310.0,4
+BED-03,Bed,31640.0,5
+BED-04,Bed,27710.0,1
+BED-05,Bed,34300.0,5
+DIN-01,Dining Set,26210.0,1
+DIN-02,Dining Set,50030.0,4
+DIN-03,Dining Set,50600.0,1
+DIN-04,Dining Set,21660.0,1
+DIN-05,Dining Set,41760.0,4
+CUR-01,Curtain,1340.0,2
+CUR-02,Curtain,2090.0,4
+CUR-03,Curtain,2080.0,4
+CUR-04,Curtain,1220.0,4
+CUR-05,Curtain,1000.0,4
+BSH-01,Bedsheet,800.0,5
+BSH-02,Bedsheet,600.0,1
+BSH-03,Bedsheet,1640.0,1
+BSH-04,Bedsheet,1630.0,5
+BSH-05,Bedsheet,740.0,4
+CUS-01,Cushion,380.0,4
+CUS-02,Cushion,580.0,3
+CUS-03,Cushion,830.0,4
+CUS-04,Cushion,900.0,1
+CUS-05,Cushion,860.0,4
+RUG-01,Rug,7370.0,4
+RUG-02,Rug,3010.0,5
+RUG-03,Rug,6670.0,1
+RUG-04,Rug,6440.0,1
+RUG-05,Rug,6500.0,2
+TWL-01,Towel,320.0,2
+TWL-02,Towel,490.0,3
+TWL-03,Towel,760.0,5
+TWL-04,Towel,760.0,2
+TWL-05,Towel,490.0,4
