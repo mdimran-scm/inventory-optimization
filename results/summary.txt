@@ -1,0 +1,5 @@
+SKUs analysed: 40
+A items: 16 SKUs = 80% of value
+Baseline annual cost: INR 3,761,713
+Optimised annual cost: INR 3,256,177
+Saving: INR 505,536 (13%)
